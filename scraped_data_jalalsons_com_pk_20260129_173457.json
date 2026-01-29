@@ -1,0 +1,158 @@
+{
+    "url": "https://jalalsons.com.pk/search?filter=13722",
+    "scraped_at": "2026-01-29 17:34:57",
+    "website_title": "Baking Goods - Jalal Sons",
+    "total_products": 15,
+    "products": [
+        {
+            "name": "Betty Crocker Super Moist Cake Mix Vanilla",
+            "price": "Betty Crocker Super Moist Cake Mix VanillaRs844ORDER NOW",
+            "price_value": 844.0,
+            "image_url": "https://static.tossdown.com/images/9fc8f972-2224-4784-beb8-6a5fa2598bd9.webp",
+            "product_url": "https://jalalsons.com.pk/product/betty-crocker-super-moist-cake-mix-vanilla-177146",
+            "description": "",
+            "image_alt": "Betty Crocker Super Moist Cake Mix Vanilla",
+            "product_id": 1
+        },
+        {
+            "name": "Mother Choice Icing Sugar(300 g)",
+            "price": "Mother Choice Icing Sugar(300 g)Rs169ORDER NOW",
+            "price_value": 169.0,
+            "image_url": "https://static.tossdown.com/images/229994d3-d23a-49e3-b423-4be7070d5a86.webp",
+            "product_url": "https://jalalsons.com.pk/product/mother-choice-icing-sugar-177150",
+            "description": "",
+            "image_alt": "Mother Choice Icing Sugar",
+            "product_id": 2
+        },
+        {
+            "name": "Mother Choice  Brown Sugar(300 g)",
+            "price": "Mother Choice  Brown Sugar(300 g)Rs169ORDER NOW",
+            "price_value": 169.0,
+            "image_url": "https://static.tossdown.com/images/6bdeeffe-7689-4e35-adbe-97c51b742282.webp",
+            "product_url": "https://jalalsons.com.pk/product/mother-choice-brown-sugar-177149",
+            "description": "",
+            "image_alt": "Mother Choice  Brown Sugar",
+            "product_id": 3
+        },
+        {
+            "name": "Betty Crocker Pancake Mix(360 g)",
+            "price": "Betty Crocker Pancake Mix(360 g)Rs798ORDER NOW",
+            "price_value": 798.0,
+            "image_url": "https://static.tossdown.com/images/f5edf39a-8596-4fbb-9bff-f96adea59060.webp",
+            "product_url": "https://jalalsons.com.pk/product/betty-crocker-pancake-mix-177144",
+            "description": "",
+            "image_alt": "Betty Crocker Pancake Mix",
+            "product_id": 4
+        },
+        {
+            "name": "Baker Choice  Milk Choc(500 g)",
+            "price": "Baker Choice  Milk Choc(500 g)Rs758ORDER NOW",
+            "price_value": 758.0,
+            "image_url": "https://static.tossdown.com/images/7281f3ab-b797-4655-9675-13e1ec626b6b.webp",
+            "product_url": "https://jalalsons.com.pk/product/baker-choice-milk-choc-177142",
+            "description": "",
+            "image_alt": "Baker Choice  Milk Choc",
+            "product_id": 5
+        },
+        {
+            "name": "American Garden Pancake Syrup(355 ml)",
+            "price": "American Garden Pancake Syrup(355 ml)Rs1,344ORDER NOW",
+            "price_value": 1344.0,
+            "image_url": "https://static.tossdown.com/images/2e8ae5f0-0acb-46a2-ad32-40b9546ad3e7.webp",
+            "product_url": "https://jalalsons.com.pk/product/american-garden-pancake-syrup-177141",
+            "description": "",
+            "image_alt": "American Garden Pancake Syrup",
+            "product_id": 6
+        },
+        {
+            "name": "Betty Crocker Super Moist Dark MixChocolate Cake",
+            "price": "Betty Crocker Super Moist Dark MixChocolate CakeRs798ORDER NOW",
+            "price_value": 798.0,
+            "image_url": "https://static.tossdown.com/images/c874aed2-2485-49e9-9cfc-64db5e250b3f.webp",
+            "product_url": "https://jalalsons.com.pk/product/betty-crocker-super-moist-dark-mixchocolate-cake-177147",
+            "description": "",
+            "image_alt": "Betty Crocker Super Moist Dark MixChocolate Cake",
+            "product_id": 7
+        },
+        {
+            "name": "Rafhan Jelly Mango(80 g)",
+            "price": "Rafhan Jelly Mango(80 g)Rs174ORDER NOW",
+            "price_value": 174.0,
+            "image_url": "https://static.tossdown.com/images/abee0047-e8ef-493d-96da-1a2802ee605b.webp",
+            "product_url": "https://jalalsons.com.pk/product/rafhan-jelly-mango-177154",
+            "description": "",
+            "image_alt": "Rafhan Jelly Mango",
+            "product_id": 8
+        },
+        {
+            "name": "Rossmoor Cocoa Powder  180G(200 g)",
+            "price": "Rossmoor Cocoa Powder  180G(200 g)Rs878ORDER NOW",
+            "price_value": 878.0,
+            "image_url": "https://static.tossdown.com/images/f95c9247-e036-4bb4-847a-1908c0102c56.webp",
+            "product_url": "https://jalalsons.com.pk/product/rossmoor-cocoa-powder-180g-177158",
+            "description": "",
+            "image_alt": "Rossmoor Cocoa Powder  180G",
+            "product_id": 9
+        },
+        {
+            "name": "Rafhan Jelly Banana(85 g)",
+            "price": "Rafhan Jelly Banana(85 g)Rs174ORDER NOW",
+            "price_value": 174.0,
+            "image_url": "https://static.tossdown.com/images/9f059bee-36c0-4a7e-b40d-b63062c3521a.webp",
+            "product_url": "https://jalalsons.com.pk/product/rafhan-jelly-banana-177153",
+            "description": "",
+            "image_alt": "Rafhan Jelly Banana",
+            "product_id": 10
+        },
+        {
+            "name": "Rossmoor Cocoa Powder  100G(100 g)",
+            "price": "Rossmoor Cocoa Powder  100G(100 g)Rs434ORDER NOW",
+            "price_value": 434.0,
+            "image_url": "https://static.tossdown.com/images/675932aa-791f-4879-bf5b-53dedd9b6c6e.webp",
+            "product_url": "https://jalalsons.com.pk/product/rossmoor-cocoa-powder-100g-177157",
+            "description": "",
+            "image_alt": "Rossmoor Cocoa Powder  100G",
+            "product_id": 11
+        },
+        {
+            "name": "Rafhan Custard Strawberry 285Gm(300 g)",
+            "price": "Rafhan Custard Strawberry 285Gm(300 g)Rs208ORDER NOW",
+            "price_value": 208.0,
+            "image_url": "https://static.tossdown.com/images/aacf8fdf-1efe-45c1-bacc-a096cf69b943.webp",
+            "product_url": "https://jalalsons.com.pk/product/rafhan-custard-strawberry-285gm-177152",
+            "description": "",
+            "image_alt": "Rafhan Custard Strawberry 285Gm",
+            "product_id": 12
+        },
+        {
+            "name": "Rafhan Pudding Egg(85 g)",
+            "price": "Rafhan Pudding Egg(85 g)Rs174ORDER NOW",
+            "price_value": 174.0,
+            "image_url": "https://static.tossdown.com/images/64675b64-0204-4293-90db-babba1dbffe3.webp",
+            "product_url": "https://jalalsons.com.pk/product/rafhan-pudding-egg-177156",
+            "description": "",
+            "image_alt": "Rafhan Pudding Egg",
+            "product_id": 13
+        },
+        {
+            "name": "Rafhan Corn Flour 285gm(285 g)",
+            "price": "Rafhan Corn Flour 285gm(285 g)Rs184ORDER NOW",
+            "price_value": 184.0,
+            "image_url": "https://static.tossdown.com/images/2b42f9c4-a9f8-4039-8e7f-6b67bf2e417d.webp",
+            "product_url": "https://jalalsons.com.pk/product/rafhan-corn-flour-285gm-177151",
+            "description": "",
+            "image_alt": "Rafhan Corn Flour 285gm",
+            "product_id": 14
+        },
+        {
+            "name": "Rafhan Jelly Strawberry(85 g)",
+            "price": "Rafhan Jelly Strawberry(85 g)Rs174ORDER NOW",
+            "price_value": 174.0,
+            "image_url": "https://static.tossdown.com/images/442c8ea1-487c-4f24-8ddb-3e9203674d97.webp",
+            "product_url": "https://jalalsons.com.pk/product/rafhan-jelly-strawberry-177155",
+            "description": "",
+            "image_alt": "Rafhan Jelly Strawberry",
+            "product_id": 15
+        }
+    ]
+}
